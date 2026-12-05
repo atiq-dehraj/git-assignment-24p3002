@@ -1,3 +1,4 @@
+
 public class Student {
 
     String name;
@@ -19,20 +20,21 @@ public class Student {
 
         return total / marks.length;
     }
-    
-    public String grade() {
-    double avg = average();
 
-    if (avg >= 90) {
-        return "A";
-    } else if (avg >= 80) {
-        return "B";
-    } else if (avg >= 70) {
-        return "C";
-    } else if (avg >= 60) {
-        return "D";
-    } else {
-        return "F";
+    public String grade() {
+        double avg = average();
+
+        if (avg >= 85) {
+            return "A";
+        } else if (avg >= 80) {
+            return "B";
+        } else if (avg >= 70) {
+            return "C";
+        } else if (avg >= 60) {
+            return "D";
+        } else {
+            return "F";
+        }
     }
 }
-}
+
